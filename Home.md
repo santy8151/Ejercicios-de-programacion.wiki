@@ -1,1 +1,1 @@
-Welcome to the ejercicios-de-programaci-n- wiki!
+Bienvenido a la documentacion y de diferente ejercicios hechos en diferentes lenguages
